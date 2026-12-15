@@ -46,14 +46,12 @@ public static class PngDecoder {
         if(png.Length < HeaderLength)
             return false;
 
-        scoped SpanReader reader = new(png);
-
-        ReadOnlySpan<byte> signature = reader.Get(8);
+        ReadOnlySpan<byte> signature = png.Get(8);
 
         if(!signature.SequenceEqual(PngSignature))
             return false;
 
-        if(!reader.TryGetChunk(out ChunkType type, out ReadOnlySpan<byte> chunk))
+        if(!png.TryGetChunk(out ChunkType type, out ReadOnlySpan<byte> chunk))
             return false;
 
         if(type != ChunkType.IHDR)
@@ -62,21 +60,19 @@ public static class PngDecoder {
         if(chunk.Length < 13)
             return false;
 
-        reader = new(chunk);
+        int width = chunk.GetInt32();
 
-        int width = reader.GetInt32();
+        int height = chunk.GetInt32();
 
-        int height = reader.GetInt32();
+        int bitDepth = chunk.GetByte();
 
-        int bitDepth = reader.GetByte();
+        ImageType imageType = (ImageType)chunk.GetByte();
 
-        ImageType imageType = (ImageType)reader.GetByte();
+        byte compressionMethod = chunk.GetByte();
 
-        byte compressionMethod = reader.GetByte();
+        byte filterMethod = chunk.GetByte();
 
-        byte filterMethod = reader.GetByte();
-
-        byte interlaceMethod = reader.GetByte();
+        byte interlaceMethod = chunk.GetByte();
 
         int size = width * height * 4;
 
@@ -164,7 +160,7 @@ public static class PngDecoder {
     }
 
     static bool TryDecodeData(ReadOnlySpan<byte> png, PngHeader header, ZLibDecoder decoder, Span<byte> packedScanlines, int packedScanlinesLength, int stride, int packedStride, int packedOffset, Span<byte> image) {
-        SpanReader reader = new(png[HeaderLength..]);
+        png = png[HeaderLength..];
 
         int offset = 0;
 
@@ -172,7 +168,7 @@ public static class PngDecoder {
 
         scoped ReadOnlySpan<byte> transparency = default;
 
-        while(reader.TryGetChunk(out ChunkType type, out ReadOnlySpan<byte> chunk)) {
+        while(png.TryGetChunk(out ChunkType type, out ReadOnlySpan<byte> chunk)) {
             switch(type) {
                 case ChunkType.PLTE:
                     if(chunk.Length > (1 << header.BitDepth) * 3)
