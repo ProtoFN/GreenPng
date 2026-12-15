@@ -1,54 +1,54 @@
-| Method              | TestImage        | Mean          | Error      | StdDev     | Allocated |
-|-------------------- |----------------- |--------------:|-----------:|-----------:|----------:|
-| DecodeGreenPng      | Greyscale        |    202.699 us |  0.8823 us |  0.7367 us |  201797 B |
-| DecodeGreenPngSpan  | Greyscale        |    204.237 us |  0.3317 us |  0.2589 us |     384 B |
-| DecodeImageMagick   | Greyscale        |    926.798 us |  2.1639 us |  1.9182 us |  206199 B |
-| DecodeStbImageSharp | Greyscale        |    283.349 us |  1.3559 us |  1.2020 us |  202024 B |
-| DecodeGreenPng      | Greyscale 1 Bit  |      9.462 us |  0.0208 us |  0.0185 us |   65944 B |
-| DecodeGreenPngSpan  | Greyscale 1 Bit  |     11.342 us |  0.0206 us |  0.0183 us |     384 B |
-| DecodeImageMagick   | Greyscale 1 Bit  |    575.601 us |  1.6781 us |  1.3101 us |   12607 B |
-| DecodeStbImageSharp | Greyscale 1 Bit  |     49.795 us |  0.2970 us |  0.2778 us |   66280 B |
-| DecodeGreenPng      | Greyscale 2 Bit  |     11.590 us |  0.0350 us |  0.0310 us |   65944 B |
-| DecodeGreenPngSpan  | Greyscale 2 Bit  |     12.706 us |  0.0234 us |  0.0195 us |     384 B |
-| DecodeImageMagick   | Greyscale 2 Bit  |    596.985 us |  1.8809 us |  1.7594 us |   20824 B |
-| DecodeStbImageSharp | Greyscale 2 Bit  |     48.980 us |  0.1271 us |  0.1127 us |   66504 B |
-| DecodeGreenPng      | Greyscale 4 Bit  |     68.480 us |  0.4597 us |  0.4300 us |  120705 B |
-| DecodeGreenPngSpan  | Greyscale 4 Bit  |     65.059 us |  0.2687 us |  0.2382 us |     384 B |
-| DecodeImageMagick   | Greyscale 4 Bit  |  1,132.553 us |  3.4328 us |  3.0431 us |   64582 B |
-| DecodeStbImageSharp | Greyscale 4 Bit  |    232.329 us |  0.9461 us |  0.8849 us |  134231 B |
-| DecodeGreenPng      | Greyscale Alpha  |     73.336 us |  0.2654 us |  0.2482 us |   65944 B |
-| DecodeGreenPngSpan  | Greyscale Alpha  |     75.556 us |  0.9204 us |  0.8609 us |     384 B |
-| DecodeImageMagick   | Greyscale Alpha  |    400.754 us |  1.1318 us |  1.0033 us |   70112 B |
-| DecodeStbImageSharp | Greyscale Alpha  |    196.043 us |  0.5322 us |  0.4718 us |   70224 B |
-| DecodeGreenPng      | Indexed          |     30.839 us |  0.1185 us |  0.1108 us |   65944 B |
-| DecodeGreenPngSpan  | Indexed          |     31.761 us |  0.1082 us |  0.0959 us |     384 B |
-| DecodeImageMagick   | Indexed          |    343.573 us |  2.7019 us |  2.5273 us |   70112 B |
-| DecodeStbImageSharp | Indexed          |     62.090 us |  0.3243 us |  0.3034 us |   69056 B |
-| DecodeGreenPng      | Indexed 1 Bit    |     23.403 us |  0.0763 us |  0.0714 us |   65944 B |
-| DecodeGreenPngSpan  | Indexed 1 Bit    |     24.404 us |  0.0752 us |  0.0703 us |     384 B |
-| DecodeImageMagick   | Indexed 1 Bit    |    519.636 us |  1.4180 us |  1.2570 us |   70118 B |
-| DecodeStbImageSharp | Indexed 1 Bit    |     47.339 us |  0.1375 us |  0.1219 us |   66448 B |
-| DecodeGreenPng      | Indexed 2 Bit    |     24.896 us |  0.0719 us |  0.0673 us |   65944 B |
-| DecodeGreenPngSpan  | Indexed 2 Bit    |     25.604 us |  0.0633 us |  0.0592 us |     384 B |
-| DecodeImageMagick   | Indexed 2 Bit    |    547.813 us |  1.5695 us |  1.3913 us |   20824 B |
-| DecodeStbImageSharp | Indexed 2 Bit    |     57.971 us |  0.4585 us |  0.4289 us |   66632 B |
-| DecodeGreenPng      | Indexed 4 Bit    |      3.232 us |  0.0042 us |  0.0037 us |    1432 B |
-| DecodeGreenPngSpan  | Indexed 4 Bit    |      3.230 us |  0.0122 us |  0.0114 us |     384 B |
-| DecodeImageMagick   | Indexed 4 Bit    |     98.379 us |  0.1801 us |  0.1504 us |    4902 B |
-| DecodeStbImageSharp | Indexed 4 Bit    |      5.644 us |  0.0283 us |  0.0265 us |    1464 B |
-| DecodeGreenPng      | Indexed Alpha    |     31.422 us |  0.1286 us |  0.1074 us |   65944 B |
-| DecodeGreenPngSpan  | Indexed Alpha    |     32.449 us |  0.1228 us |  0.1089 us |     384 B |
-| DecodeImageMagick   | Indexed Alpha    |    569.126 us |  2.3104 us |  2.1611 us |   70118 B |
-| DecodeStbImageSharp | Indexed Alpha    |     62.374 us |  0.2070 us |  0.1835 us |   69056 B |
-| DecodeGreenPng      | Indexed Filtered |     88.663 us |  0.8627 us |  0.8070 us |  181455 B |
-| DecodeGreenPngSpan  | Indexed Filtered |     84.573 us |  0.2539 us |  0.2251 us |     384 B |
-| DecodeImageMagick   | Indexed Filtered |    677.455 us |  3.9246 us |  3.6711 us |  185820 B |
-| DecodeStbImageSharp | Indexed Filtered |    197.398 us |  1.3448 us |  1.2580 us |  182123 B |
-| DecodeGreenPng      | Truecolor        |  8,634.202 us | 29.8417 us | 27.9140 us | 4197258 B |
-| DecodeGreenPngSpan  | Truecolor        |  8,418.924 us | 37.3098 us | 33.0742 us |     384 B |
-| DecodeImageMagick   | Truecolor        | 24,906.703 us | 38.8143 us | 32.4117 us | 4200779 B |
-| DecodeStbImageSharp | Truecolor        | 26,224.718 us | 65.2322 us | 61.0182 us | 6132054 B |
-| DecodeGreenPng      | Truecolor Alpha  |  1,990.350 us | 12.8943 us | 11.4304 us | 4197250 B |
-| DecodeGreenPngSpan  | Truecolor Alpha  |  1,862.381 us |  5.8118 us |  4.8531 us |     624 B |
-| DecodeImageMagick   | Truecolor Alpha  | 19,742.613 us | 68.8816 us | 64.4319 us | 4200779 B |
-| DecodeStbImageSharp | Truecolor Alpha  | 10,022.882 us | 29.2075 us | 27.3207 us | 4211060 B |
+| Method              | TestImage        | Mean          | Error       | StdDev      | Allocated |
+|-------------------- |----------------- |--------------:|------------:|------------:|----------:|
+| DecodeGreenPng      | Greyscale        |    178.934 us |   2.0515 us |   1.7131 us |  201618 B |
+| DecodeGreenPngSpan  | Greyscale        |    169.726 us |   0.8222 us |   0.7691 us |     144 B |
+| DecodeImageMagick   | Greyscale        |  1,226.864 us |   8.1662 us |   6.8192 us |  205732 B |
+| DecodeStbImageSharp | Greyscale        |    293.318 us |   2.3311 us |   2.1805 us |  202042 B |
+| DecodeGreenPng      | Greyscale 1 Bit  |      8.547 us |   0.0647 us |   0.0573 us |   65704 B |
+| DecodeGreenPngSpan  | Greyscale 1 Bit  |      8.920 us |   0.0243 us |   0.0216 us |     144 B |
+| DecodeImageMagick   | Greyscale 1 Bit  |    709.106 us |   5.1308 us |   4.7994 us |   11927 B |
+| DecodeStbImageSharp | Greyscale 1 Bit  |     50.033 us |   0.3465 us |   0.3242 us |   66280 B |
+| DecodeGreenPng      | Greyscale 2 Bit  |      9.654 us |   0.0959 us |   0.0898 us |   65704 B |
+| DecodeGreenPngSpan  | Greyscale 2 Bit  |      9.963 us |   0.0582 us |   0.0454 us |     144 B |
+| DecodeImageMagick   | Greyscale 2 Bit  |    730.041 us |   1.4927 us |   1.3962 us |   20144 B |
+| DecodeStbImageSharp | Greyscale 2 Bit  |     48.988 us |   0.1449 us |   0.1356 us |   66504 B |
+| DecodeGreenPng      | Greyscale 4 Bit  |     66.325 us |   0.5882 us |   0.5214 us |  120464 B |
+| DecodeGreenPngSpan  | Greyscale 4 Bit  |     58.370 us |   0.0940 us |   0.0833 us |     144 B |
+| DecodeImageMagick   | Greyscale 4 Bit  |  1,415.316 us |   2.6948 us |   2.3889 us |   63876 B |
+| DecodeStbImageSharp | Greyscale 4 Bit  |    254.101 us |   2.0292 us |   1.6945 us |  134422 B |
+| DecodeGreenPng      | Greyscale Alpha  |     71.233 us |   0.1209 us |   0.1010 us |   65704 B |
+| DecodeGreenPngSpan  | Greyscale Alpha  |     71.681 us |   0.1979 us |   0.1652 us |     144 B |
+| DecodeImageMagick   | Greyscale Alpha  |    395.412 us |   1.3412 us |   1.2545 us |   69432 B |
+| DecodeStbImageSharp | Greyscale Alpha  |    145.017 us |   0.5925 us |   0.5542 us |   70224 B |
+| DecodeGreenPng      | Indexed          |     31.112 us |   0.0806 us |   0.0714 us |   65704 B |
+| DecodeGreenPngSpan  | Indexed          |     31.765 us |   0.0698 us |   0.0653 us |     144 B |
+| DecodeImageMagick   | Indexed          |    445.646 us |   1.0561 us |   0.8819 us |   69432 B |
+| DecodeStbImageSharp | Indexed          |     53.266 us |   0.1717 us |   0.1340 us |   69056 B |
+| DecodeGreenPng      | Indexed 1 Bit    |     23.678 us |   0.0561 us |   0.0497 us |   65704 B |
+| DecodeGreenPngSpan  | Indexed 1 Bit    |     24.309 us |   0.1853 us |   0.1733 us |     144 B |
+| DecodeImageMagick   | Indexed 1 Bit    |    465.744 us |   0.9625 us |   0.8533 us |   69432 B |
+| DecodeStbImageSharp | Indexed 1 Bit    |     46.661 us |   0.1751 us |   0.1552 us |   66448 B |
+| DecodeGreenPng      | Indexed 2 Bit    |     24.691 us |   0.0866 us |   0.0810 us |   65704 B |
+| DecodeGreenPngSpan  | Indexed 2 Bit    |     25.337 us |   0.0471 us |   0.0417 us |     144 B |
+| DecodeImageMagick   | Indexed 2 Bit    |    701.786 us |   2.0538 us |   1.7150 us |   20144 B |
+| DecodeStbImageSharp | Indexed 2 Bit    |     54.355 us |   0.1156 us |   0.1025 us |   66632 B |
+| DecodeGreenPng      | Indexed 4 Bit    |      2.975 us |   0.0077 us |   0.0068 us |    1192 B |
+| DecodeGreenPngSpan  | Indexed 4 Bit    |      2.982 us |   0.0216 us |   0.0202 us |     144 B |
+| DecodeImageMagick   | Indexed 4 Bit    |    108.718 us |   0.6942 us |   0.6494 us |    4221 B |
+| DecodeStbImageSharp | Indexed 4 Bit    |      5.045 us |   0.0114 us |   0.0106 us |    1464 B |
+| DecodeGreenPng      | Indexed Alpha    |     31.163 us |   0.0632 us |   0.0527 us |   65704 B |
+| DecodeGreenPngSpan  | Indexed Alpha    |     31.737 us |   0.0736 us |   0.0688 us |     144 B |
+| DecodeImageMagick   | Indexed Alpha    |    512.389 us |   1.9190 us |   1.6024 us |   69438 B |
+| DecodeStbImageSharp | Indexed Alpha    |     53.359 us |   0.3286 us |   0.3074 us |   69056 B |
+| DecodeGreenPng      | Indexed Filtered |     84.100 us |   0.5008 us |   0.4439 us |  181213 B |
+| DecodeGreenPngSpan  | Indexed Filtered |     79.532 us |   0.1058 us |   0.0938 us |     144 B |
+| DecodeImageMagick   | Indexed Filtered |  1,032.319 us |   3.9873 us |   3.5346 us |  185306 B |
+| DecodeStbImageSharp | Indexed Filtered |    242.828 us |   1.6239 us |   1.5190 us |  182374 B |
+| DecodeGreenPng      | Truecolor        |  7,123.424 us |  23.5400 us |  20.8676 us | 4197364 B |
+| DecodeGreenPngSpan  | Truecolor        |  6,870.211 us |  18.1635 us |  16.1015 us |     144 B |
+| DecodeImageMagick   | Truecolor        | 30,143.552 us | 135.8290 us | 127.0545 us | 4200159 B |
+| DecodeStbImageSharp | Truecolor        | 20,440.663 us |  94.7458 us |  88.6253 us | 6132333 B |
+| DecodeGreenPng      | Truecolor Alpha  |  1,938.562 us |  15.2060 us |  14.2237 us | 4196972 B |
+| DecodeGreenPngSpan  | Truecolor Alpha  |  1,674.846 us |  11.1691 us |   9.9012 us |     144 B |
+| DecodeImageMagick   | Truecolor Alpha  | 19,388.749 us | 132.4422 us | 123.8865 us | 4200159 B |
+| DecodeStbImageSharp | Truecolor Alpha  |  9,042.224 us |  36.5154 us |  32.3699 us | 4211204 B |
