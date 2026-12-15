@@ -227,11 +227,9 @@ public static class PngDecoder {
         prevScanline.Clear();
 
         for(int y = 0; y < header.Height; y++) {
-            int packedOffset = packedStride * y;
+            ReadOnlySpan<byte> packedScanline = packedScanlines.Slice(packedStride * y, packedStride);
 
-            byte type = packedScanlines[packedOffset];
-
-            ReadOnlySpan<byte> packedScanline = packedScanlines.Slice(packedOffset + 1, packedStride - 1);
+            byte type = packedScanline.GetByte();
 
             Span<byte> scanline = scanlines.Slice(stride * y, stride);
 
@@ -263,11 +261,9 @@ public static class PngDecoder {
         prevScanline.Clear();
 
         for(int y = 0; y < header.Height; y++) {
-            int packedOffset = packedStride * y;
+            ReadOnlySpan<byte> packedScanline = packedScanlines.Slice(packedStride * y, packedStride);
 
-            byte type = packedScanlines[packedOffset];
-
-            ReadOnlySpan<byte> packedScanline = packedScanlines.Slice(packedOffset + 1, packedStride - 1);
+            byte type = packedScanline.GetByte();
 
             Span<byte> scanline = scanlines.Slice(stride * y, stride);
 
