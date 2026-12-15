@@ -21,7 +21,7 @@
 
   <ItemGroup>
     <None Include="../README.md" Pack="true" PackagePath="" Condition="$(IncludeReadme) == true" />
-    <None Include="LICENSE.txt" Pack="true" PackagePath="" />
+    <None Include="../LICENSE.txt" Pack="true" PackagePath="" />
   </ItemGroup>
 
 </Project>
